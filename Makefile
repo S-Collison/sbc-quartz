@@ -55,7 +55,7 @@ COMMON_ARGS += $(BUILD_ARGS)
 # extra variables
 
 PKGS_PREFIX ?= ghcr.io/siderolabs
-PKGS ?= v1.14.0-74-g0d77e64
+PKGS ?= v1.15.0-11-g5d965ca
 TOOLS_PREFIX ?= ghcr.io/siderolabs
 TOOLS ?= v1.15.0-alpha.0-16-g54f72f9
 
